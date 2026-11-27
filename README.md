@@ -684,7 +684,7 @@ Potential improvements include:
 
 The complete project report for **IMU-GPS Localization Using GTSAM and EKF** is available below.
 
-👉 [📥 View Project Report (PDF)](./IDP_Report.pdf)
+👉 [📥 View Project Report (PDF)](https://github.com/subhadipchaulya123/imu_gps_gtsam/blob/main/IDP_Report.pdf)
 
 ### Dataset Output
 
