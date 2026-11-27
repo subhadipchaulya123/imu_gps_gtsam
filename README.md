@@ -680,6 +680,12 @@ Potential improvements include:
 
 [View My Project on GitHub](https://github.com/subhadipchaulya123/IDP_PROJECT_2026_3RD-SEM)
 
+##  📚 Project Documentation
+
+The complete project report for **IMU-GPS Localization Using GTSAM and EKF** is available below.
+
+👉 [📥 View Project Report (PDF)](./IDP_Report.pdf)
+
 ### Dataset Output
 
 To explore the dataset processing results, IMU synchronization, GPS coordinate conversion, and fused trajectory, visit the [Result](https://github.com/subhadipchaulya123/imu_gps_gtsam/blob/main/Result.md).
