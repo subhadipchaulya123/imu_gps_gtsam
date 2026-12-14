@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # IMU GPS Tracker
 
@@ -8,9 +8,7 @@
   <img src="https://img.shields.io/badge/Download-Android%20APK-brightgreen?style=for-the-badge&logo=android" alt="Download APK">
 </a>
 
-<a href="https://github.com/subhadipchaulya123/imu_gps_gtsam/releases/latest">
-  **Download Latest Version (v1.0.0)**
-</a>
+**[Download Latest Version (v1.0.0)](https://github.com/subhadipchaulya123/imu_gps_gtsam/releases/latest)**
 
 </div>
 
@@ -104,24 +102,24 @@ The pipeline consists of the following stages:
 
 ```text
 imu_gps_gtsam/
-â”œâ”€â”€ .venv/
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ AccelerometerUncalibrated.csv
-â”‚   â”œâ”€â”€ GyroscopeUncalibrated.csv
-â”‚   â””â”€â”€ Location.csv
-â”œâ”€â”€ output/
-â”‚   â”œâ”€â”€ Synchronized_IMU.csv
-â”‚   â”œâ”€â”€ GPS_ENU.csv
-â”‚   â”œâ”€â”€ Fused_Trajectory.csv
-â”‚   â””â”€â”€ Fused_Trajectory.png
-â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ synchronize.py
-â”‚   â”œâ”€â”€ gps_to_enu.py
-â”‚   â”œâ”€â”€ gtsam_fusion_core.py
-â”‚   â”œâ”€â”€ gtsam_fusion_csv.py
-â”‚   â””â”€â”€ plot_trajectory.py
-â”œâ”€â”€ README.md
-â””â”€â”€ requirements.txt
+├── .venv/
+├── data/
+│   ├── AccelerometerUncalibrated.csv
+│   ├── GyroscopeUncalibrated.csv
+│   └── Location.csv
+├── output/
+│   ├── Synchronized_IMU.csv
+│   ├── GPS_ENU.csv
+│   ├── Fused_Trajectory.csv
+│   └── Fused_Trajectory.png
+├── scripts/
+│   ├── synchronize.py
+│   ├── gps_to_enu.py
+│   ├── gtsam_fusion_core.py
+│   ├── gtsam_fusion_csv.py
+│   └── plot_trajectory.py
+├── README.md
+└── requirements.txt
 ```
 
 *Note: The structure above represents the expected project layout. Generated files appear in `output/` after running the corresponding scripts.*
@@ -134,7 +132,7 @@ imu_gps_gtsam/
 
 Sensor Logger is a free, easy-to-use, cross-platform application for recording data from various sensors available on smartphones. It supports exporting recorded data in formats such as CSV, JSON, SQLite, and KML, making it useful for sensor-based research and development.
 
-For this project, Sensor Logger was used to collect Inertial Measurement Unit (IMU) and GPS data for an IMUâ€“GPS sensor fusion system using GTSAM.
+For this project, Sensor Logger was used to collect Inertial Measurement Unit (IMU) and GPS data for an IMU–GPS sensor fusion system using GTSAM.
 
 ### Sensors Used
 
@@ -154,7 +152,7 @@ The accelerometer and gyroscope measurements were processed to prepare synchroni
 
 ### Purpose of Data Collection
 
-The collected sensor data serves as the input for the IMUâ€“GPS fusion pipeline. The IMU measurements provide information about device motion, while GPS measurements provide position references.
+The collected sensor data serves as the input for the IMU–GPS fusion pipeline. The IMU measurements provide information about device motion, while GPS measurements provide position references.
 
 These data sources are used together by the GTSAM-based fusion system to estimate the device's position, orientation, and velocity over time.
 
@@ -373,11 +371,11 @@ The sensor data is stored in the following directory:
 
 ```text
 imu_gps_gtsam/
-â”‚
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ AccelerometerUncalibrated.csv
-â”‚   â”œâ”€â”€ GyroscopeUncalibrated.csv
-â”‚   â””â”€â”€ Location.csv
+│
+├── data/
+│   ├── AccelerometerUncalibrated.csv
+│   ├── GyroscopeUncalibrated.csv
+│   └── Location.csv
 ```
 
 ### 1. Accelerometer Data
@@ -416,14 +414,14 @@ The accelerometer provides linear acceleration measurements along the X, Y, and 
 
 Before using the data for sensor fusion, the accelerometer and gyroscope measurements are synchronized to ensure that the readings correspond to the appropriate timestamps. This synchronization is important for maintaining temporal consistency during motion estimation.
 
-The synchronized IMU data serves as an input to the IMUâ€“GPS sensor fusion pipeline. GTSAM uses IMU measurements with other available sensor information to estimate the device's position, orientation, and velocity over time.
+The synchronized IMU data serves as an input to the IMU–GPS sensor fusion pipeline. GTSAM uses IMU measurements with other available sensor information to estimate the device's position, orientation, and velocity over time.
 
 **Key Features:**
 - Contains accelerometer and gyroscope measurements.
 - Organizes sensor readings according to their timestamps.
 - Maintains temporal alignment between different IMU measurements.
 - Supports motion estimation and orientation tracking.
-- Provides input data for IMUâ€“GPS sensor fusion using GTSAM.
+- Provides input data for IMU–GPS sensor fusion using GTSAM.
 - Helps reduce synchronization-related inconsistencies during sensor data processing.
 
 **Purpose:** The primary purpose of this file is to provide temporally synchronized IMU measurements for subsequent processing, motion estimation, and integration with GPS data in the sensor fusion system.
@@ -561,7 +559,7 @@ xdg-open output/Fused_Trajectory.png
 
 ### View My Dataset Output:
    
- To see the actual output and results of my IMUâ€“GPS sensor fusion project, visit the [Results](https://github.com/subhadipchaulya123/imu_gps_gtsam/blob/main/Result.md) section in my GitHub repository.
+ To see the actual output and results of my IMU–GPS sensor fusion project, visit the [Results](https://github.com/subhadipchaulya123/imu_gps_gtsam/blob/main/Result.md) section in my GitHub repository.
 
 
 
@@ -679,7 +677,7 @@ Potential improvements include:
 **Result:** A CSV-based GPS-IMU processing pipeline that produces a trajectory output and a visualization for further evaluation.
 
    ### View My Dataset Output:
-   To see the actual output and results of my IMUâ€“GPS sensor fusion project, visit the [README.md â€“ Output and Results](https://github.com/subhadipchaulya123/IDP_PROJECT_2026_3RD-SEM/blob/main/output.md) section in my GitHub repository.
+   To see the actual output and results of my IMU–GPS sensor fusion project, visit the [README.md – Output and Results](https://github.com/subhadipchaulya123/IDP_PROJECT_2026_3RD-SEM/blob/main/output.md) section in my GitHub repository.
 
 
 ---
@@ -691,17 +689,17 @@ Potential improvements include:
 - **University:** Adamas University
 - **Department:** Computer Science and Engineering
 - **Specialization:** Artificial Intelligence and Machine Learning
-- **Project:** IMUâ€“GPS Sensor Fusion Using GTSAM
+- **Project:** IMU–GPS Sensor Fusion Using GTSAM
 
 ### Project Repository
 
 [View My Project on GitHub](https://github.com/subhadipchaulya123/IDP_PROJECT_2026_3RD-SEM)
 
-##  ðŸ“š Project Documentation
+##  📚 Project Documentation
 
 The complete project report for **IMU-GPS Localization Using GTSAM and EKF** is available below.
 
-ðŸ‘‰ [ðŸ“¥ View Project Report (PDF)](https://github.com/subhadipchaulya123/imu_gps_gtsam/blob/main/IDP_Report.pdf)
+👉 [📥 View Project Report (PDF)](https://github.com/subhadipchaulya123/imu_gps_gtsam/blob/main/IDP_Report.pdf)
 
 ### Dataset Output
 
@@ -710,4 +708,3 @@ To explore the dataset processing results, IMU synchronization, GPS coordinate c
 ---
 
 *Developed as part of an academic project at Adamas University.*
-
