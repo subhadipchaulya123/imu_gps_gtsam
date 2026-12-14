@@ -13,7 +13,7 @@
 </div>
 
 ---
-## Project Overview
+## 🎯 Project Overview
 
 GPS and IMU are commonly used for navigation and localization.
 
@@ -21,9 +21,9 @@ GPS provides absolute position measurements, while an Inertial Measurement Unit 
 
 However, both sensors have limitations:
 
-- GPS measurements can be noisy and have a relatively low update frequency.
-- IMU measurements can accumulate errors over time.
-- Accelerometer and gyroscope biases can cause position and orientation drift.
+- ✨ GPS measurements can be noisy and have a relatively low update frequency.
+- ✨ IMU measurements can accumulate errors over time.
+- ✨ Accelerometer and gyroscope biases can cause position and orientation drift.
 
 This project combines GPS and IMU data using GTSAM to estimate a trajectory using information from both sensors.
 
@@ -47,13 +47,13 @@ How can GPS position measurements and high-frequency IMU measurements be combine
 
 The main objectives of this project are:
 
-1. Process accelerometer, gyroscope, and GPS data collected from a smartphone.
-2. Synchronize accelerometer and gyroscope measurements using timestamps.
-3. Convert geographic GPS coordinates into a local metric coordinate system.
-4. Combine IMU motion information and GPS position constraints using GTSAM.
-5. Account for accelerometer and gyroscope biases in the estimation model.
-6. Generate a trajectory from the fusion pipeline.
-7. Visualize the GPS and fused trajectories for comparison.
+1. 🔹 Process accelerometer, gyroscope, and GPS data collected from a smartphone.
+2. 🔹 Synchronize accelerometer and gyroscope measurements using timestamps.
+3. 🔹 Convert geographic GPS coordinates into a local metric coordinate system.
+4. 🔹 Combine IMU motion information and GPS position constraints using GTSAM.
+5. 🔹 Account for accelerometer and gyroscope biases in the estimation model.
+6. 🔹 Generate a trajectory from the fusion pipeline.
+7. 🔹 Visualize the GPS and fused trajectories for comparison.
 
 
 
@@ -68,14 +68,14 @@ The proposed solution uses **GTSAM-based sensor fusion**.
 
 The pipeline consists of the following stages:
 
-1. Collect raw sensor data.
-2. Synchronize accelerometer and gyroscope measurements.
-3. Convert GPS coordinates into local metric coordinates.
-4. Process IMU measurements using the GTSAM fusion implementation.
-5. Incorporate GPS position measurements.
-6. Estimate IMU biases and update the state estimate.
-7. Generate the trajectory output.
-8. Visualize the result using Matplotlib.
+1. 🔹 Collect raw sensor data.
+2. 🔹 Synchronize accelerometer and gyroscope measurements.
+3. 🔹 Convert GPS coordinates into local metric coordinates.
+4. 🔹 Process IMU measurements using the GTSAM fusion implementation.
+5. 🔹 Incorporate GPS position measurements.
+6. 🔹 Estimate IMU biases and update the state estimate.
+7. 🔹 Generate the trajectory output.
+8. 🔹 Visualize the result using Matplotlib.
 
 
 ## System Architecture
@@ -83,7 +83,7 @@ The pipeline consists of the following stages:
 
 
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -138,9 +138,9 @@ For this project, Sensor Logger was used to collect Inertial Measurement Unit (I
 
 The following sensors were used for data collection:
 
-- **Accelerometer:** Records linear acceleration along the X, Y, and Z axes.
-- **Gyroscope:** Records angular velocity along the X, Y, and Z axes.
-- **GPS:** Provides location information, including latitude and longitude, for position estimation.
+- ✨ **Accelerometer:** Records linear acceleration along the X, Y, and Z axes.
+- ✨ **Gyroscope:** Records angular velocity along the X, Y, and Z axes.
+- ✨ **GPS:** Provides location information, including latitude and longitude, for position estimation.
 
 ### Data Collection Configuration
 
@@ -160,16 +160,16 @@ These data sources are used together by the GTSAM-based fusion system to estimat
 
 Sensor Logger supports recording data from a wide range of smartphone sensors and device features, including:
 
-- Accelerometer and gravity vector
-- Gyroscope and device orientation
-- Magnetometer and compass
-- GPS location, altitude, speed, and heading
-- Barometer and atmospheric pressure
-- Microphone and audio measurements
-- Camera images, video, and depth (where supported)
-- Pedometer and activity data
-- Device battery level and state
-- Additional sensors and device information, depending on the platform
+- ✨ Accelerometer and gravity vector
+- ✨ Gyroscope and device orientation
+- ✨ Magnetometer and compass
+- ✨ GPS location, altitude, speed, and heading
+- ✨ Barometer and atmospheric pressure
+- ✨ Microphone and audio measurements
+- ✨ Camera images, video, and depth (where supported)
+- ✨ Pedometer and activity data
+- ✨ Device battery level and state
+- ✨ Additional sensors and device information, depending on the platform
 
 ### Application Link
 
@@ -185,26 +185,26 @@ In this project, we use **uncalibrated accelerometer and gyroscope data** collec
 
 ### Reasons for Using Uncalibrated Data
 
-1. **Realistic Sensor Measurements:** Uncalibrated data represents sensor readings before the operating system's calibration corrections are applied. This helps us study the behavior of IMU sensors under realistic conditions.
+1. 🔹 **Realistic Sensor Measurements:** Uncalibrated data represents sensor readings before the operating system's calibration corrections are applied. This helps us study the behavior of IMU sensors under realistic conditions.
 
-2. **IMU Bias Estimation:** Accelerometers and gyroscopes may contain measurement biases. Using uncalibrated measurements allows us to investigate how GTSAM estimates and accounts for these biases during sensor fusion.
+2. 🔹 **IMU Bias Estimation:** Accelerometers and gyroscopes may contain measurement biases. Using uncalibrated measurements allows us to investigate how GTSAM estimates and accounts for these biases during sensor fusion.
 
-3. **Understanding Sensor Errors:** Raw measurements may contain biases, noise, and other imperfections. Working with these measurements helps us understand how sensor errors affect motion estimation.
+3. 🔹 **Understanding Sensor Errors:** Raw measurements may contain biases, noise, and other imperfections. Working with these measurements helps us understand how sensor errors affect motion estimation.
 
-4. **Improved Understanding of Sensor Fusion:** Using uncalibrated data helps us study how IMU measurements and GPS position observations complement each other during trajectory estimation.
+4. 🔹 **Improved Understanding of Sensor Fusion:** Using uncalibrated data helps us study how IMU measurements and GPS position observations complement each other during trajectory estimation.
 
-5. **Testing GTSAM's IMU Preintegration:** GTSAM supports IMU preintegration and bias estimation. Uncalibrated sensor measurements provide a useful input for evaluating these capabilities when appropriate sensor noise parameters and bias models are configured.
+5. 🔹 **Testing GTSAM's IMU Preintegration:** GTSAM supports IMU preintegration and bias estimation. Uncalibrated sensor measurements provide a useful input for evaluating these capabilities when appropriate sensor noise parameters and bias models are configured.
 
 ### How Uncalibrated Data Is Used in Our Project
 
 The project follows these steps:
 
-1. Collect uncalibrated accelerometer and gyroscope data using Sensor Logger.
-2. Export the recorded sensor measurements into CSV files.
-3. Synchronize the accelerometer and gyroscope measurements using their timestamps.
-4. Prepare the synchronized IMU data and GPS measurements for the sensor fusion pipeline.
-5. Use GTSAM to combine IMU motion constraints and GPS position measurements.
-6. Estimate the device's trajectory using the configured optimization and sensor models.
+1. 🔹 Collect uncalibrated accelerometer and gyroscope data using Sensor Logger.
+2. 🔹 Export the recorded sensor measurements into CSV files.
+3. 🔹 Synchronize the accelerometer and gyroscope measurements using their timestamps.
+4. 🔹 Prepare the synchronized IMU data and GPS measurements for the sensor fusion pipeline.
+5. 🔹 Use GTSAM to combine IMU motion constraints and GPS position measurements.
+6. 🔹 Estimate the device's trajectory using the configured optimization and sensor models.
 
 ### Important Consideration
 
@@ -259,9 +259,9 @@ The `gps_to_enu.py` script uses UTM projection to obtain metric Easting and Nort
 
 The output represents:
 
-- **East:** local eastward displacement in meters.
-- **North:** local northward displacement in meters.
-- **Up:** relative altitude in meters.
+- ✨ **East:** local eastward displacement in meters.
+- ✨ **North:** local northward displacement in meters.
+- ✨ **Up:** relative altitude in meters.
 
 Output:
 
@@ -278,10 +278,10 @@ The fusion pipeline uses IMU measurements and GPS position measurements to estim
 
 The implementation includes components such as:
 
-- IMU preintegration
-- GPS position factors
-- IMU bias modeling
-- Incremental updates using ISAM2
+- ✨ IMU preintegration
+- ✨ GPS position factors
+- ✨ IMU bias modeling
+- ✨ Incremental updates using ISAM2
 
 The exact behavior depends on the implementation and its configuration.
 
@@ -312,14 +312,14 @@ Matplotlib is used for visualization; it does not perform sensor fusion.
 
 See [Coordinate System](https://github.com/subhadipchaulya123/imu_gps_gtsam_____IDP_PROJECT_2026_3RD_SEM/blob/main/Coordinate.md)  for the full documentation of coordinate systems.
 
-## Installation
+## 📥 Installation
 
 ### Prerequisites
 
-- Ubuntu Linux 24.04 LTS
-- Python 3
-- Git
-- A working Python virtual environment
+- ✨ Ubuntu Linux 24.04 LTS
+- ✨ Python 3
+- ✨ Git
+- ✨ A working Python virtual environment
 
 ### 1. Clone the repository
 
@@ -341,7 +341,7 @@ source .venv/bin/activate
 ```
 
 
-### 3. Install dependencies
+### 📥 3. Install dependencies
 
 ```bash
 python -m pip install --upgrade pip
@@ -384,9 +384,9 @@ imu_gps_gtsam/
 
 Contains accelerometer measurements along three axes:
 
-- X-axis acceleration
-- Y-axis acceleration
-- Z-axis acceleration
+- ✨ X-axis acceleration
+- ✨ Y-axis acceleration
+- ✨ Z-axis acceleration
 
 ### 2. Gyroscope Data
 
@@ -394,9 +394,9 @@ Contains accelerometer measurements along three axes:
 
 Contains angular velocity measurements along three axes:
 
-- X-axis angular velocity
-- Y-axis angular velocity
-- Z-axis angular velocity
+- ✨ X-axis angular velocity
+- ✨ Y-axis angular velocity
+- ✨ Z-axis angular velocity
 
 ### 3. GPS Data
 
@@ -417,12 +417,12 @@ Before using the data for sensor fusion, the accelerometer and gyroscope measure
 The synchronized IMU data serves as an input to the IMU–GPS sensor fusion pipeline. GTSAM uses IMU measurements with other available sensor information to estimate the device's position, orientation, and velocity over time.
 
 **Key Features:**
-- Contains accelerometer and gyroscope measurements.
-- Organizes sensor readings according to their timestamps.
-- Maintains temporal alignment between different IMU measurements.
-- Supports motion estimation and orientation tracking.
-- Provides input data for IMU–GPS sensor fusion using GTSAM.
-- Helps reduce synchronization-related inconsistencies during sensor data processing.
+- ✨ Contains accelerometer and gyroscope measurements.
+- ✨ Organizes sensor readings according to their timestamps.
+- ✨ Maintains temporal alignment between different IMU measurements.
+- ✨ Supports motion estimation and orientation tracking.
+- ✨ Provides input data for IMU–GPS sensor fusion using GTSAM.
+- ✨ Helps reduce synchronization-related inconsistencies during sensor data processing.
 
 **Purpose:** The primary purpose of this file is to provide temporally synchronized IMU measurements for subsequent processing, motion estimation, and integration with GPS data in the sensor fusion system.
 
@@ -452,7 +452,7 @@ source .venv/bin/activate
 
 Ensure that `(venv)` appears in your terminal prompt.
 
-### Step 3: Verify GTSAM Installation
+### 📥 Step 3: Verify GTSAM Installation
 
 Run:
 
@@ -547,7 +547,7 @@ xdg-open output/Fused_Trajectory.png
 
 
 
-## Output Files
+## 📊 Output Files
 
 | File | Description |
 |---|---|
@@ -557,7 +557,7 @@ xdg-open output/Fused_Trajectory.png
 | `Fused_Trajectory.png` | Visualization comparing GPS and fusion output |
 
 
-### View My Dataset Output:
+### 📂 View My Dataset Output:
    
  To see the actual output and results of my IMU–GPS sensor fusion project, visit the [Results](https://github.com/subhadipchaulya123/imu_gps_gtsam/blob/main/Result.md) section in my GitHub repository.
 
@@ -635,36 +635,36 @@ For more gtsam information see [GTSAM_WORKING_PROCESS](https://github.com/subhad
 
 ## Limitations
 
-- GPS quality depends on the environment and receiver.
-- Uncalibrated IMU measurements may contain bias and noise.
-- Incorrect sensor units can produce physically invalid estimates.
-- Timestamp errors can affect synchronization and fusion.
-- Coordinate-frame and gravity conventions must be consistent.
-- A successful program run does not by itself establish that the estimated trajectory is accurate.
-- The trajectory output should be validated against GPS measurements and, ideally, an independent ground-truth trajectory.
+- ✨ GPS quality depends on the environment and receiver.
+- ✨ Uncalibrated IMU measurements may contain bias and noise.
+- ✨ Incorrect sensor units can produce physically invalid estimates.
+- ✨ Timestamp errors can affect synchronization and fusion.
+- ✨ Coordinate-frame and gravity conventions must be consistent.
+- ✨ A successful program run does not by itself establish that the estimated trajectory is accurate.
+- ✨ The trajectory output should be validated against GPS measurements and, ideally, an independent ground-truth trajectory.
 
 ---
 
-## Future Improvements
+## 🚀 Future Improvements
 
 Potential improvements include:
 
-- Calibrate accelerometer and gyroscope measurements.
-- Validate sensor units and coordinate frames.
-- Evaluate trajectory error using ground-truth data.
-- Tune noise models and bias parameters.
-- Add quantitative trajectory metrics.
-- Improve visualization with time-series and error plots.
-- Integrate live sensor data for real-time localization.
-- Evaluate the method on longer datasets and different environments.
+- ✨ Calibrate accelerometer and gyroscope measurements.
+- ✨ Validate sensor units and coordinate frames.
+- ✨ Evaluate trajectory error using ground-truth data.
+- ✨ Tune noise models and bias parameters.
+- ✨ Add quantitative trajectory metrics.
+- ✨ Improve visualization with time-series and error plots.
+- ✨ Integrate live sensor data for real-time localization.
+- ✨ Evaluate the method on longer datasets and different environments.
 
 ---
 
-## References
+## 📚 References
 
-- [GTSAM](https://github.com/borglab/gtsam)
-- [PaulKemppi/gtsam_fusion](https://github.com/PaulKemppi/gtsam_fusion)
-- [Awesome Sensor Logger](https://github.com/tszheichoi/awesome-sensor-logger)
+- ✨ [GTSAM](https://github.com/borglab/gtsam)
+- ✨ [PaulKemppi/gtsam_fusion](https://github.com/PaulKemppi/gtsam_fusion)
+- ✨ [Awesome Sensor Logger](https://github.com/tszheichoi/awesome-sensor-logger)
 
 ---
 
@@ -682,14 +682,14 @@ Potential improvements include:
 
 ---
 
-## Author
+## 👨‍💻 Author
 
 **Subhadip Chaulya**
 
-- **University:** Adamas University
-- **Department:** Computer Science and Engineering
-- **Specialization:** Artificial Intelligence and Machine Learning
-- **Project:** IMU–GPS Sensor Fusion Using GTSAM
+- ✨ **University:** Adamas University
+- ✨ **Department:** Computer Science and Engineering
+- ✨ **Specialization:** Artificial Intelligence and Machine Learning
+- ✨ **Project:** IMU–GPS Sensor Fusion Using GTSAM
 
 ### Project Repository
 
@@ -701,7 +701,7 @@ The complete project report for **IMU-GPS Localization Using GTSAM and EKF** is 
 
 👉 [📥 View Project Report (PDF)](https://github.com/subhadipchaulya123/imu_gps_gtsam/blob/main/IDP_Report.pdf)
 
-### Dataset Output
+### 📂 Dataset Output
 
 To explore the dataset processing results, IMU synchronization, GPS coordinate conversion, and fused trajectory, visit the [Result](https://github.com/subhadipchaulya123/imu_gps_gtsam/blob/main/Result.md).
 
