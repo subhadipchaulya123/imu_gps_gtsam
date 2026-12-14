@@ -660,6 +660,70 @@ Potential improvements include:
 
 ---
 
+# 📱 IMU GPS Tracker – Android Application
+
+### 1. 📌 Introduction
+
+The IMU GPS Tracker is an Android application developed as part of an IMU–GPS-based localization project. The project focuses on combining data from GPS and Inertial Measurement Unit (IMU) sensors to support position estimation and trajectory analysis. GPS provides geographic position information, while the accelerometer and gyroscope provide motion-related measurements. The project uses GTSAM (Georgia Tech Smoothing and Mapping) for factor-graph-based sensor fusion.
+
+### 2. 📥 How to Download the APK
+
+1. Open the official GitHub repository of the IMU GPS Tracker project.
+2. Navigate to the **Releases** section.
+3. Open the latest release, named **IMU GPS Tracker v1.0.0**.
+4. Find the `IMU-GPS-Tracker.apk` file under the Assets section.
+5. Tap the APK file to download it to your Android device.
+6. Wait until the download is completed before proceeding with installation.
+
+### 3. 📲 How to Install the Application
+
+1. Open the **Downloads** folder on your Android smartphone.
+2. Locate the downloaded `IMU-GPS-Tracker.apk` file.
+3. Tap the APK file to start the installation process.
+4. If Android displays a security warning, allow installation from that source through the device settings.
+5. Tap the **Install** button and wait for the installation to finish.
+6. After successful installation, tap **Open** or locate the application icon in your app menu.
+
+### 4. 🚀 How to Use the Application
+
+1. Open the **IMU GPS Tracker** application from your Android device.
+2. Explore the application interface and the features available on the home screen.
+3. Follow the instructions displayed in the application, if provided.
+4. Use the available interface to access the application's supported localization-related functions.
+5. For sensor-data processing and trajectory estimation, use the project's Python-based processing pipeline separately.
+6. Review the generated output files to examine synchronized IMU measurements, GPS coordinates, and the fused trajectory.
+7. Use the generated trajectory visualization to compare GPS and fusion results.
+
+### 5. ⚙️ Technologies Used
+
+- 🐍 **Python:** Main programming language for data processing.
+- ⚙️ **GTSAM:** Factor-graph-based sensor fusion and optimization.
+- 🔢 **NumPy:** Numerical computations.
+- 🐼 **Pandas:** CSV processing and timestamp synchronization.
+- 🌍 **UTM:** Conversion of geographic GPS coordinates into metric coordinates.
+- 🧭 **ENU:** Local East-North-Up coordinate representation.
+- 📊 **Matplotlib:** Trajectory visualization.
+- 🔄 **ISAM2:** Incremental optimization supported by GTSAM.
+
+### 6. 🎯 Main Project Features
+
+- 📍 GPS-based position information.
+- 📡 IMU measurements using accelerometer and gyroscope data.
+- 🔄 Synchronization of sensor measurements using timestamps.
+- 🌍 Conversion of GPS coordinates into a local coordinate system.
+- ⚙️ GTSAM-based GPS and IMU sensor-fusion pipeline.
+- 📊 Generation and visualization of trajectory results.
+- 📱 Android application interface through an installable APK.
+
+### 7. ⚠️ Important Information
+
+The available APK is a debug build. The Python, GTSAM, and related processing environment is not automatically bundled or launched by the Android application. The complete sensor-fusion pipeline must be configured separately on a computer using the project source code and required dependencies.
+
+### 8. 🔗 Project Availability
+
+The application APK and source code are available through the project's GitHub repository. Users can download the application, explore the project documentation, and study the implementation for further development.
+
+---
 ## 📚 References
 
 - ⚙️ [GTSAM](https://github.com/borglab/gtsam)
