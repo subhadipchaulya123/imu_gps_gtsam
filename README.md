@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Download-Android%20APK-brightgreen?style=for-the-badge&logo=android" alt="Download APK">
 </a>
 
-**[Download Latest Version (v1.0.0)](https://github.com/subhadipchaulya123/imu_gps_gtsam/releases/latest)**
+**[Download Latest Version (v1.1)](https://github.com/subhadipchaulya123/imu_gps_gtsam/releases/latest)**
 
 </div>
 
