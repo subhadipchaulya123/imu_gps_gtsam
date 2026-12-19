@@ -12,6 +12,9 @@
 
 **[Download Latest Version (v1.2)](https://github.com/subhadipchaulya123/imu_gps_gtsam/releases/latest)**
 
+<a href="https://github.com/subhadipchaulya123/imu_gps_gtsam/releases/latest">
+  <img src="https://img.shields.io/badge/Download-Android%20APK-brightgreen?style=for-the-badge&logo=android" alt="Download Latest APK(https://github.com/subhadipchaulya123/imu_gps_gtsam/releases/latest)">
+</a>
 </div>
 
 ---
