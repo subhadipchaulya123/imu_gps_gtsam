@@ -9,6 +9,7 @@
 </a>
 
 **[Download Version (v1.1)](https://github.com/subhadipchaulya123/imu_gps_gtsam/releases/latest)**
+
 **[Download Latest Version (v1.2)](https://github.com/subhadipchaulya123/imu_gps_gtsam/releases/latest)**
 
 </div>
